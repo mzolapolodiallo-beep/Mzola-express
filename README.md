@@ -48,3 +48,4 @@ VITE_SUPABASE_URL=votre_url_supabase
 VITE_SUPABASE_ANON_KEY=votre_cle_anon_supabase
 npm run dev
 Astuce pour GitHub :** Lors de la création de votre dépôt sur `github.com`, cochez l'option **Private** (Privé) si vous souhaitez garder votre code source confidentiel pendant le développement, tout en pouvant le déployer gratuitement sur Vercel.
+https://dakar-conakry-fret-p-4rng.bolt.host
