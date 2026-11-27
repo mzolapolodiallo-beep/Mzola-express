@@ -1,2 +1,2 @@
-# Mzola-express
+Astuce pour GitHub :** Lors de la création de votre dépôt sur `github.com`, cochez l'option **Private** (Privé) si vous souhaitez garder votre code source confidentiel pendant le développement, tout en pouvant le déployer gratuitement sur Vercel.# Mzola-express
 Bourse de fret numérique temps réel dédiée au corridor Dakar – Conakry (Sénégal – Guinée) pour toutes catégories de transporteurs (1T à 40T+) : mise en relation directe, groupage (LTL) et camion complet (FTL), vérification KYC, conversion FCFA/GNF et suivi de livraison sécurisé par code OTP.
